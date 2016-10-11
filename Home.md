@@ -10,8 +10,7 @@
 
 ### [Gatys et al.](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf)
     * Mostra o formato da rede;
-    * * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
-* Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
+    * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
 Combina um modelo de texturas paramétricas baseado em CNN com um método para inverter suas representações em imagem;
     * Representação do conteúdo: camadas superiores da rede, objetos e sua disposição na imagem;
     * As representações de conteúdo e estilo na imagem são bem separáveis, mas não podem ser completamente dissociados;
