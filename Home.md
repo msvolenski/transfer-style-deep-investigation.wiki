@@ -1,5 +1,12 @@
-Welcome to the transfer-style-deep-investigation wiki!
+## Ideias propostas
+* extender os limites do modelo
+    * isolar o efeito das cores
+    * o que é transferível e o que não é
+* gerar uma imagem a partir de várias outras (extrair estilo de vários Van Goghs e aplicar isto na imagem com o conteúdo)
+* ideias menos interessantes
+    * reduzir tempo de execução do modelo -> objetivos: processamento em tempo real ou hardware limitado (smartphone)
 
+## Textos recomendados
 
 * Formato da rede: http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf
 
