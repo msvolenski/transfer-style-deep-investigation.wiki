@@ -41,7 +41,7 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
 * [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
 * [style-transfer](https://github.com/fzliu/style-transfer)
 * [neural-doodle](https://github.com/alexjc/neural-doodle)
-
+* [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
 ## Outras fontes
 
 * [artistic style blog](http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html)
