@@ -37,6 +37,7 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
 
 ## Implementações
 
+* [stylist](https://github.com/hnarayanan/stylist) (implementação em Python)
 * [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
 * [style-transfer](https://github.com/fzliu/style-transfer)
 * [neural-doodle](https://github.com/alexjc/neural-doodle)
