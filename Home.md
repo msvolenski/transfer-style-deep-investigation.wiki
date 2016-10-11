@@ -6,9 +6,9 @@
 * ideias menos interessantes
     * reduzir tempo de execução do modelo -> objetivos: processamento em tempo real ou hardware limitado (smartphone)
 
-## Textos recomendados
+##Artigos
 
-* http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf
+### [Gatys et al.](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf)
     * Mostra o formato da rede;
     * Combina um modelo de texturas paramétricas baseado em CNN com um método para inverter suas representações em imagem;
     * Representação do conteúdo: camadas superiores da rede, objetos e sua disposição na imagem;
@@ -20,29 +20,35 @@
     * As imagens sintetizadas às vezes estão sujeitas a um ruído de baixa frequência, especialmente quanto as imagens de conteúdo e de estilo são fotografias. O fotorrealismo é afetado;
     * Pode ser possível construir técnicas eficientes de "de-noising" para pós-processamento das imagens;
     * Não está claro se conteúdo e estilo podem ser **totalmente** separados;
-* http://cs.stanford.edu/people/jcjohns/papers/eccv16/JohnsonECCV16.pdf
+
+### [Jonhson et al.](http://cs.stanford.edu/people/jcjohns/papers/eccv16/JohnsonECCV16.pdf)
     * Comparado ao método acima, a rede produz imagens com qualidade similar, 3 ordens de magnitude mais rápido;
-    * Usa *perceptual loss functions* (diferenças entre representações de características de alto nível extraídas das imagens de CNNs pré-treinadas) ao invés de *per-pixel losses* (diferença entre os pixels de uma imagem para a outra);
+    * Usa __perceptual loss functions__ (diferenças entre representações de características de alto nível extraídas das imagens de CNNs pré-treinadas) ao invés de *per-pixel losses* (diferença entre os pixels de uma imagem para a outra);
     * Combina duas abordagens: treino de *feed-forward transformation networks* para tarefas de transformação e o treino de redes usando *perceptual loss functions* que dependem de características de alto nível de uma *loss network* pré-treinada;
     * A transformação roda em tempo real;
     * Mahendran and Vedaldi. http://www.robots.ox.ac.uk/~vedaldi/assets/pubs/mahendran15understanding.pdf
         * inversão de características de redes convolucionais para entender as informações da imagem retidas por diferentes camadas da rede;
     * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
     * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
+
 * https://arxiv.org/pdf/1508.06576v2.pdf
 
 * https://arxiv.org/pdf/1604.08610v1.pdf
 
-* http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html
 
-* https://github.com/jcjohnson/fast-neural-style
+## Implementações
 
-* https://github.com/fzliu/style-transfer
+* [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
+* [style-transfer](https://github.com/fzliu/style-transfer)
+* [neural-doodle](https://github.com/alexjc/neural-doodle)
 
-* http://www.genekogan.com/works/style-transfer.html
+## Outras fontes
 
-* https://github.com/alexjc/neural-doodle
+ [artistic style blog](http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html)
 
-### Curiosidades
+ [informal introduction to style transfer](http://www.genekogan.com/works/style-transfer.html)
+
+
+## Curiosidades
 
 * http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Schulter_Fast_and_Accurate_2015_CVPR_paper.pdf
