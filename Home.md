@@ -50,7 +50,7 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
 * [artistic style blog](http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html)
 * [informal introduction to style transfer](http://www.genekogan.com/works/style-transfer.html)
 * [feed-forward-neural-doodle](http://dmitryulyanov.github.io/feed-forward-neural-doodle/)
-
+* [artistic-style-transfer](https://harishnarayanan.org/writing/artistic-style-transfer/)
 
 ## Curiosidades
 
