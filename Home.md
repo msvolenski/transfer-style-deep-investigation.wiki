@@ -33,7 +33,6 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
     * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
 * https://arxiv.org/pdf/1508.06576v2.pdf
 * https://arxiv.org/pdf/1604.08610v1.pdf
-* http://dmitryulyanov.github.io/feed-forward-neural-doodle/
 
 ## Implementações
 
@@ -46,6 +45,7 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
 
 * [artistic style blog](http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html)
 * [informal introduction to style transfer](http://www.genekogan.com/works/style-transfer.html)
+* [feed-forward-neural-doodle](http://dmitryulyanov.github.io/feed-forward-neural-doodle/)
 
 
 ## Curiosidades
