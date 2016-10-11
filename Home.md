@@ -27,6 +27,8 @@
     * A transformação roda em tempo real;
     * Mahendran and Vedaldi. http://www.robots.ox.ac.uk/~vedaldi/assets/pubs/mahendran15understanding.pdf
         * inversão de características de redes convolucionais para entender as informações da imagem retidas por diferentes camadas da rede;
+    * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
+    * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
 * https://arxiv.org/pdf/1508.06576v2.pdf
 
 * https://arxiv.org/pdf/1604.08610v1.pdf
