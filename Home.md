@@ -6,7 +6,7 @@
 * ideias menos interessantes
     * reduzir tempo de execução do modelo -> objetivos: processamento em tempo real ou hardware limitado (smartphone)
 
-##Artigos
+## Artigos
 
 ### [Gatys et al.](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf)
     * Mostra o formato da rede;
@@ -31,11 +31,9 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
         * inversão de características de redes convolucionais para entender as informações da imagem retidas por diferentes camadas da rede;
     * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
     * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
-
 * https://arxiv.org/pdf/1508.06576v2.pdf
-
 * https://arxiv.org/pdf/1604.08610v1.pdf
-
+* http://dmitryulyanov.github.io/feed-forward-neural-doodle/
 
 ## Implementações
 
@@ -46,7 +44,6 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
 ## Outras fontes
 
 * [artistic style blog](http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html)
-
 * [informal introduction to style transfer](http://www.genekogan.com/works/style-transfer.html)
 
 
