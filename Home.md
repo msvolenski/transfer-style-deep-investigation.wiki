@@ -33,6 +33,8 @@ Combina um modelo de texturas paramétricas baseado em CNN com um método para i
     * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
 * https://arxiv.org/pdf/1508.06576v2.pdf
 * https://arxiv.org/pdf/1604.08610v1.pdf
+* https://arxiv.org/pdf/1603.01768v1.pdf
+* https://arxiv.org/pdf/1601.04589v1.pdf
 
 ## Implementações
 
