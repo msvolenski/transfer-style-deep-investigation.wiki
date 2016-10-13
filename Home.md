@@ -32,8 +32,18 @@
 * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
 * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
 
-* [Li and Wand](https://arxiv.org/pdf/1601.04589v1.pdf)
+### [Li and Wand](https://arxiv.org/pdf/1601.04589v1.pdf)
+* Usa modelos de Markov Random Filter (MRF) e dCNNs (deep Convolutional Neural Networks);
+* Assume-se que as dependências estatísticas mais releantes em uma imagem estão presentes em níveis locais e aprende-se a distribuição pela *likelihood* de *patches* locais da imagem;
+* O modelo generativo MRF é usado em camadas superiores da rede (relu3_1 e relu4_1 da rede VGG com 19 camadas);
+* A tarefa de generalização dentro de categorias de objetos e mistura plausível é feita pela inversão das camadas inferiores da rede dCNN;
+* As codificações superiores dos neurons da rede são mais perceptivelmente lineares;
+* A combinação dos métodos de MRF com dCNN se beneficia da facilidade da dCNN de casar porções relacionadas das imagens automaticamente, sem anotações do usuário;
+* Aumenta fortemente a plausibilidade de se gerar fotografias sintetizadas, o que não era possível antes;
+* Transfere-se o estilo da imagem de estilo (Xs) no *layout* da imagem de conteúdo (Xc), tornando a codificação neural de alto nível da imagem sintetizada (X) similar ao da imagem de conteúdo (Xc), usando *patches* locais similares aos da imagem de estilo (Xs);
+* 
 
+### Others
 * https://arxiv.org/pdf/1508.06576v2.pdf
 * https://arxiv.org/pdf/1604.08610v1.pdf
 * https://arxiv.org/pdf/1603.01768v1.pdf
