@@ -41,7 +41,13 @@
 * A combinação dos métodos de MRF com dCNN se beneficia da facilidade da dCNN de casar porções relacionadas das imagens automaticamente, sem anotações do usuário;
 * Aumenta fortemente a plausibilidade de se gerar fotografias sintetizadas, o que não era possível antes;
 * Transfere-se o estilo da imagem de estilo (Xs) no *layout* da imagem de conteúdo (Xc), tornando a codificação neural de alto nível da imagem sintetizada (X) similar ao da imagem de conteúdo (Xc), usando *patches* locais similares aos da imagem de estilo (Xs);
-* 
+* Penaliza a norma do gradiente ao quadrado para encorajar a suavização na imagem sintetizada;
+* Resultados no casamento de *patches*:
+    * Nas camadas inferiores (relu2_1) é mais sensível a variações na aparência;
+    * Nas camadas intermediárias (relu3_1 e relu4_1) são obtidos os melhores resultados, pois geralmente são treinadas para reconhecer partes de objetos;
+    * Nas camadas superiores (relu5_1) diminui a qualidade do casamento devido ao aumento da invariância da aparência;
+* Por este motivo são usados os *patches* neurais das camadas relu3_1 e relu4_1 como MRF para restringir o processo de síntese;
+* A mesclagem é melhor nas camadas intermediárias; 
 
 ### Others
 * https://arxiv.org/pdf/1508.06576v2.pdf
