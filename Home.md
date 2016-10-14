@@ -49,6 +49,12 @@
 * Por este motivo são usados os *patches* neurais das camadas relu3_1 e relu4_1 como MRF para restringir o processo de síntese;
 * A mesclagem é melhor nas camadas intermediárias; 
 
+### [Li and Wand - Precomputed Real-Time Texture Synthesis with
+Markovian Generative Adversarial Networks](https://arxiv.org/pdf/1604.04382v1.pdf)
+
+### [Ulyanov et al. - Texture Networks: Feed-forward Synthesis of Textures and Stylized Images](https://arxiv.org/pdf/1603.03417v1.pdf)
+
+
 ### Others
 * https://arxiv.org/pdf/1508.06576v2.pdf
 * https://arxiv.org/pdf/1604.08610v1.pdf
