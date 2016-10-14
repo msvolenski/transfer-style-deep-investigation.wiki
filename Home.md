@@ -32,7 +32,7 @@
 * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
 * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
 
-### [Li and Wand](https://arxiv.org/pdf/1601.04589v1.pdf)
+### [Li and Wand - Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis] (https://arxiv.org/pdf/1601.04589v1.pdf)
 * Usa modelos de Markov Random Filter (MRF) e dCNNs (deep Convolutional Neural Networks);
 * Assume-se que as dependências estatísticas mais releantes em uma imagem estão presentes em níveis locais e aprende-se a distribuição pela *likelihood* de *patches* locais da imagem;
 * O modelo generativo MRF é usado em camadas superiores da rede (relu3_1 e relu4_1 da rede VGG com 19 camadas);
@@ -49,8 +49,7 @@
 * Por este motivo são usados os *patches* neurais das camadas relu3_1 e relu4_1 como MRF para restringir o processo de síntese;
 * A mesclagem é melhor nas camadas intermediárias; 
 
-### [Li and Wand - Precomputed Real-Time Texture Synthesis with
-Markovian Generative Adversarial Networks](https://arxiv.org/pdf/1604.04382v1.pdf)
+### [Li and Wand - Precomputed Real-Time Texture Synthesis with Markovian Generative Adversarial Networks](https://arxiv.org/pdf/1604.04382v1.pdf)
 
 ### [Ulyanov et al. - Texture Networks: Feed-forward Synthesis of Textures and Stylized Images](https://arxiv.org/pdf/1603.03417v1.pdf)
 
