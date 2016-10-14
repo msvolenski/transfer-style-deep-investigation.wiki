@@ -74,8 +74,11 @@
 
 * [artistic style blog](http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html)
 * [informal introduction to style transfer](http://www.genekogan.com/works/style-transfer.html)
-* [feed-forward-neural-doodle](http://dmitryulyanov.github.io/feed-forward-neural-doodle/)
-* [artistic-style-transfer](https://harishnarayanan.org/writing/artistic-style-transfer/)
+* [feed forward neural doodle](http://dmitryulyanov.github.io/feed-forward-neural-doodle/)
+* [artistic style transfer](https://harishnarayanan.org/writing/artistic-style-transfer/)
+* **[VGG16 model for Keras](https://gist.github.com/baraldilorenzo/07d7802847aaad0a35d3)**
+* **[VGG16 in TensorFlow](https://www.cs.toronto.edu/~frossard/post/vgg16/)**
+* **[Caffe to TensorFlow model converter](https://github.com/ethereon/caffe-tensorflow)**
 
 ## Curiosidades
 
