@@ -10,8 +10,7 @@
 
 ### [Gatys et al.](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf)
 * Mostra o formato da rede; 16conv5pooling16layers VGGnet (Simonyan_2014) https://arxiv.org/pdf/1409.1556.pdf
-* Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
-* Combina um modelo de texturas paramétricas baseado em CNN com um método para inverter suas representações em imagem;
+* Combina um modelo de texturas paramétricas baseado em CNN com um método para inverter suas representações em imagem para gerar imagens que simultaneamente casem com o estilo  (cores, estruturas locais) de uma obra de arte enquanto preserva o arranjo global ( conteúdo ) de uma foto dada.
 * Representação do conteúdo: camadas superiores da rede, objetos e sua disposição na imagem;
 * As representações de conteúdo e estilo na imagem são bem separáveis, mas não podem ser completamente dissociados;
 * Gatys explora esta separabilidade. "Passa por uma rede" uma imagem estilo e por outra rede uma imagem conteúdo. Representações de estilo são extraídas em cada camada da primeira rede e representações de conteúdo são extraídas da penúltima camada da segunda rede. Uma terceira rede recebe inicialmente um ruído branco e gera, em cada camada, representações calculadas pela matriz de Gram. As distancias entre as representações da primeira rede (rede de estilo ) e da terceira rede geram as funções de perda para o estilo, enquanto as distancias entre as representações da segunda rede e da terceira geram as funções de perda para o conteúdo. Estas duas funções combinam-se linearmente e geram um erro que é propagado do final para o inicio da terceira rede (gradiente descendente). O gradiente é atualizado até haver um match entre as características de estilo e de conteúdo, resultando uma imagem de entrada da terceira rede com o estilo da primeira rede e o conteúdo da segunda.
@@ -24,7 +23,8 @@
 * Não está claro se conteúdo e estilo podem ser **totalmente** separados;
 
 ### [Jonhson et al.](http://cs.stanford.edu/people/jcjohns/papers/eccv16/JohnsonECCV16.pdf)
-* Comparado ao método acima, a rede produz imagens com qualidade similar, 3 ordens de magnitude mais rápido;
+* Comparado ao método acima (Gatys), a rede produz imagens com qualidade similar, 3 ordens de magnitude mais rápido;
+* Jonhson et al. demora mais para treinar um estilo, (cerca de 4hs em uma GTX Titan X), mas uma vez treinado, o estilo pode ser utilizado para qualquer entrada de conteúdo. 
 * Usa __perceptual loss functions__ (diferenças entre representações de características de alto nível extraídas das imagens de CNNs pré-treinadas) ao invés de *per-pixel losses* (diferença entre os pixels de uma imagem para a outra);
 * Combina duas abordagens: treino de *feed-forward transformation networks* para tarefas de transformação e o treino de redes usando *perceptual loss functions* que dependem de características de alto nível de uma *loss network* pré-treinada;
 * A transformação roda em tempo real;
@@ -32,6 +32,7 @@
     * inversão de características de redes convolucionais para entender as informações da imagem retidas por diferentes camadas da rede;
 * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
 * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
+* Image Transform Net -> Deep Residual CNN 
 
 ### [Li and Wand - Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis] (https://arxiv.org/pdf/1601.04589v1.pdf)
 * Usa modelos de Markov Random Filter (MRF) e dCNNs (deep Convolutional Neural Networks);
