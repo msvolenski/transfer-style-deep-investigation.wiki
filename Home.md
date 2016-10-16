@@ -72,10 +72,11 @@
     * [neural-style-transfer](https://github.com/titu1994/Neural-Style-Transfer) (implementação em Keras 1.1.0)
 * Johnson et al. "Perceptual Losses for Real-Time Style Transfer and Super-Resolution ":
     * [fast-neural-style] (https://github.com/jcjohnson/fast-neural-style) (torch Lua) 
-* [neural-doodle](https://github.com/alexjc/neural-doodle)
+* Li and Wand "Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis" :
+    *  [CNNMRF](https://github.com/chuanli11/CNNMRF)
 * [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
+* [neural-doodle](https://github.com/alexjc/neural-doodle)
 
-* [CNNMRF](https://github.com/chuanli11/CNNMRF)
 
 ## Outras fontes
 
