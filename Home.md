@@ -10,6 +10,7 @@
 
 ### [Gatys et al.](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf)
 * Mostra o formato da rede; 16conv5pooling16layers VGGnet (Simonyan_2014) https://arxiv.org/pdf/1409.1556.pdf
+* Pré-treinada na ImageNet (Russakovsky_2015) https://arxiv.org/pdf/1409.0575v3.pdf
 * Combina um modelo de texturas paramétricas baseado em CNN com um método para inverter suas representações em imagem para gerar imagens que simultaneamente casem com o estilo  (cores, estruturas locais) de uma obra de arte enquanto preserva o arranjo global ( conteúdo ) de uma foto dada.
 * Representação do conteúdo: camadas superiores da rede, objetos e sua disposição na imagem;
 * As representações de conteúdo e estilo na imagem são bem separáveis, mas não podem ser completamente dissociados;
@@ -24,7 +25,7 @@
 
 ### [Jonhson et al.](http://cs.stanford.edu/people/jcjohns/papers/eccv16/JohnsonECCV16.pdf)
 * Comparado ao método acima (Gatys), a rede produz imagens com qualidade similar, 3 ordens de magnitude mais rápido;
-* Jonhson et al. demora mais para treinar um estilo, (cerca de 4hs em uma GTX Titan X), mas uma vez treinado, o estilo pode ser utilizado para qualquer entrada de conteúdo. 
+* Jonhson et al. demora mais para treinar um estilo, (cerca de 4hs em uma GTX Titan X), mas uma vez treinado, o estilo pode ser utilizado para qualquer entrada de conteúdo. Daí vem seu ganho de 3 ordens de magnitude.
 * Usa __perceptual loss functions__ (diferenças entre representações de características de alto nível extraídas das imagens de CNNs pré-treinadas) ao invés de *per-pixel losses* (diferença entre os pixels de uma imagem para a outra);
 * Combina duas abordagens: treino de *feed-forward transformation networks* para tarefas de transformação e o treino de redes usando *perceptual loss functions* que dependem de características de alto nível de uma *loss network* pré-treinada;
 * A transformação roda em tempo real;
@@ -32,7 +33,7 @@
     * inversão de características de redes convolucionais para entender as informações da imagem retidas por diferentes camadas da rede;
 * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
 * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
-* Image Transform Net -> Deep Residual CNN 
+* Image Transform Net -> Deep Residual CNN. Utiliza as funções de erro propostas por Gatys na VGG16 (pré-treinada na ImageNet) para treinar os pesos da rede feed-forward a fim de efetuar uma transformação na imagem que leva a imagem de saída y^ a ser perceptualmente similar a uma imagem objetivo.
 
 ### [Li and Wand - Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis] (https://arxiv.org/pdf/1601.04589v1.pdf)
 * Usa modelos de Markov Random Filter (MRF) e dCNNs (deep Convolutional Neural Networks);
