@@ -67,9 +67,10 @@
 
 * Gatys et al. "Convolutional neural networks for artistic style transfer"
 [stylist]  (https://github.com/hnarayanan/stylist) (implementação em Python) 
+* Gatys et al. "A Neural Algorithm of Artistic Style"
+[style-transfer](https://github.com/fzliu/style-transfer) (pyCaffe-based implementation)
 * Johnson et al. "Perceptual Losses for Real-Time Style Transfer and Super-Resolution "
 [fast-neural-style] (https://github.com/jcjohnson/fast-neural-style) (torch Lua) 
-* [style-transfer](https://github.com/fzliu/style-transfer)
 * [neural-doodle](https://github.com/alexjc/neural-doodle)
 * [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
 * [neural-style-transfer](https://github.com/titu1994/Neural-Style-Transfer)
