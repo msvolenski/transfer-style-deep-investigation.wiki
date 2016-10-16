@@ -9,11 +9,12 @@
 ## Artigos
 
 ### [Gatys et al.](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf)
-* Mostra o formato da rede;
+* Mostra o formato da rede; 16conv5pooling16layers VGGnet (Simonyan_2014) https://arxiv.org/pdf/1409.1556.pdf
 * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
 * Combina um modelo de texturas paramétricas baseado em CNN com um método para inverter suas representações em imagem;
 * Representação do conteúdo: camadas superiores da rede, objetos e sua disposição na imagem;
 * As representações de conteúdo e estilo na imagem são bem separáveis, mas não podem ser completamente dissociados;
+* Gatys explora esta separabilidade. "Passa por uma rede" uma imagem estilo e por outra rede uma imagem conteúdo. Representações de estilo são extraídas em cada camada da primeira rede e representações de conteúdo são extraídas da penúltima camada da segunda rede. Uma terceira rede recebe inicialmente um ruído branco e gera, em cada camada, representações calculadas pela matriz de Gram. As distancias entre as representações da primeira rede (rede de estilo ) e da terceira rede geram as funções de perda para o estilo, enquanto as distancias entre as representações da segunda rede e da terceira geram as funções de perda para o conteúdo. Estas duas funções combinam-se linearmente e geram um erro que é propagado do final para o inicio da terceira rede (gradiente descendente). O gradiente é atualizado até haver um match entre as características de estilo e de conteúdo, resultando uma imagem de entrada da terceira rede com o estilo da primeira rede e o conteúdo da segunda.
 * Como a função de perda é uma combinação linear das funções de perda para o conteúdo e para o estilo, é possível regular suavemente a ênfase na reconstrução do estilo ou do conteúdo;
 * Combinando as representações de estilo com as camadas superiores da rede preserva as estruturas locais da imagem;
 * As imagens sintetizadas lembram muito as cores e a iluminação da imagem de estilo;
