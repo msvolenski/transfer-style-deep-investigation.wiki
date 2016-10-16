@@ -66,7 +66,7 @@
 ## Implementações
 
 * Gatys et al. "Convolutional neural networks for artistic style transfer"
-[stylist]  (https://github.com/hnarayanan/stylist) (implementação em Python) 
+** [stylist]  (https://github.com/hnarayanan/stylist) (implementação em Python) 
 * Gatys et al. "A Neural Algorithm of Artistic Style"
 [style-transfer](https://github.com/fzliu/style-transfer) (pyCaffe-based implementation)
 [neural-style-transfer](https://github.com/titu1994/Neural-Style-Transfer) (implementação em Keras 1.1.0)
