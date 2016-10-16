@@ -65,8 +65,8 @@
 
 ## Implementações
 
-* [stylist](https://github.com/hnarayanan/stylist) (implementação em Python)
-* [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
+* [stylist] Gatys et al. (https://github.com/hnarayanan/stylist) (implementação em Python)
+* [fast-neural-style] Johnson et al. (https://github.com/jcjohnson/fast-neural-style) (torch Lua)
 * [style-transfer](https://github.com/fzliu/style-transfer)
 * [neural-doodle](https://github.com/alexjc/neural-doodle)
 * [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
