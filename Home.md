@@ -69,11 +69,12 @@
 [stylist]  (https://github.com/hnarayanan/stylist) (implementação em Python) 
 * Gatys et al. "A Neural Algorithm of Artistic Style"
 [style-transfer](https://github.com/fzliu/style-transfer) (pyCaffe-based implementation)
+[neural-style-transfer](https://github.com/titu1994/Neural-Style-Transfer) (implementação em Keras 1.1.0)
 * Johnson et al. "Perceptual Losses for Real-Time Style Transfer and Super-Resolution "
 [fast-neural-style] (https://github.com/jcjohnson/fast-neural-style) (torch Lua) 
 * [neural-doodle](https://github.com/alexjc/neural-doodle)
 * [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
-* [neural-style-transfer](https://github.com/titu1994/Neural-Style-Transfer)
+
 * [CNNMRF](https://github.com/chuanli11/CNNMRF)
 
 ## Outras fontes
