@@ -85,8 +85,11 @@ The Missing Ingredient for Fast Stylization](https://128.84.21.199/pdf/1607.0802
     * [neural-style-transfer](https://github.com/titu1994/Neural-Style-Transfer) (implementação em Keras 1.1.0)
 * Johnson et al. "Perceptual Losses for Real-Time Style Transfer and Super-Resolution ":
     * [fast-neural-style] (https://github.com/jcjohnson/fast-neural-style) (torch Lua) 
+    * [testure_nets] (https://github.com/DmitryUlyanov/texture_nets) (torch Lua)
 * Li and Wand "Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis" :
     *  [CNNMRF](https://github.com/chuanli11/CNNMRF) (torch Lua) 
+* Ulyanov et al "Texture Networks: Feed-forward Synthesis of Textures and Stylized Images":
+    *  [testure_nets](https://github.com/DmitryUlyanov/texture_nets) (torch Lua) 
 * [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
 * [neural-doodle](https://github.com/alexjc/neural-doodle)
 
