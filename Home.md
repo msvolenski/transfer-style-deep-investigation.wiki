@@ -58,11 +58,11 @@
 
 * Comparado aos métodos acima, a rede produz imagens com qualidade similar;
 * Ulyanov et al. demora para treinar um estilo cerca de 2hs em uma Tesla K40), mas uma vez treinado, o estilo pode ser utilizado para qualquer entrada de conteúdo, reduzindo o tempo de ~10 segundos (Gatys) para ~20ms;
-* Tambem (como o Jonhson ) utiliza uma feedforward convNet em uma abordagem generativa treinando os pesos por gradiente descendente através dos descritores de rede propostos por Gatys;
+* Tambem (como o Jonhson ) utiliza uma feedforward convNet em uma abordagem generativa treinando os pesos por gradiente descendente através dos descritores de rede propostos por Gatys, porem em uma VGG19 no lugar da VGG16;
 * No caso, a rede é uma GAN [Goodfellow et al. - Generative Adversarial Network](https://arxiv.org/pdf/1406.2661v1.pdf);
     * "The main idea behind a GAN is to have two competing neural network models. One takes noise as input and generates samples (and so is called the generator). The other model (called the discriminator) receives samples from both the generator and the training data, and has to be able to distinguish between the two sources. These two networks play a continuous game, where the generator is learning to produce more and more realistic samples, and the discriminator is learning to get better and better at distinguishing generated data from real data. These two networks are trained simultaneously, and the hope is that the competition will drive the generated samples to be indistinguishable from real data. [John Glover - An introduction to Generative Adversarial Networks (with code in TensorFlow)] (http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/);
-* 
-* Utiliza uma arquitetura multi-escala, capaz de imagens de imagem arbritrária.
+* A rede generativa recebe inicialmente um ruido e tem os pesos treinados  até que a rede discriminativa não perceba a diferença entre uma dada amostra ( oriunda da VGG19 ) e uma amostra gerada. Uma vez treinada, a rede generativa, pode receber um conteudo qualquer e gerará uma imagem com estilo treinado.
+* Utiliza uma arquitetura multi-escala, capaz de gerar imagens de dimensão arbritrária.
 
 
 
