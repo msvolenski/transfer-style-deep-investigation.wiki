@@ -56,6 +56,12 @@
 
 ### [Ulyanov et al. - Texture Networks: Feed-forward Synthesis of Textures and Stylized Images](https://arxiv.org/pdf/1603.03417v1.pdf)
 
+* Comparado aos métodos acima, a rede produz imagens com qualidade similar;
+* Ulyanov et al. demora para treinar um estilo cerca de 2hs em uma Tesla K40), mas uma vez treinado, o estilo pode ser utilizado para qualquer entrada de conteúdo, reduzindo o tempo de ~10 segundos (Gatys) para ~20ms;
+* Tbem (como o Jonhson ) utiliza como uma abordagem generativa. No caso, uma GAN ### [Goodfellow et al. - Generative Adversarial Network](https://arxiv.org/pdf/1406.2661v1.pdf)
+
+
+
 
 ### Others
 * https://arxiv.org/pdf/1508.06576v2.pdf
