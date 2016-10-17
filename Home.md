@@ -63,8 +63,7 @@
 * A rede generativa recebe inicialmente um ruido e tem os pesos treinados  até que a rede discriminativa não perceba a diferença entre uma dada amostra ( oriunda da VGG19 ) e uma amostra gerada. Uma vez treinada, a rede generativa, pode receber um conteudo qualquer e gerará uma imagem com estilo treinado.
 * Utiliza uma arquitetura multi-escala, capaz de gerar imagens de dimensão arbritrária.
 
-+++++++++++ trabalho mais recente ++++++++++++
-### [Ulyanov et al. - Instance Normalization:
+* Trabalho mais recente, com pequenos ajustes [Ulyanov et al. - Instance Normalization:
 The Missing Ingredient for Fast Stylization](https://128.84.21.199/pdf/1607.08022v1.pdf)
 
 
