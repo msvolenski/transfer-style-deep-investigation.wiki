@@ -89,6 +89,8 @@ The Missing Ingredient for Fast Stylization](https://128.84.21.199/pdf/1607.0802
     * [testure_nets] (https://github.com/DmitryUlyanov/texture_nets) (torch Lua)
 * Li and Wand "Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis" :
     *  [CNNMRF](https://github.com/chuanli11/CNNMRF) (torch Lua) 
+* Li and Wand "Precomputed Real-Time Texture Synthesis with Markovian Generative Adversarial Networks". :
+    *  [MGANs](https://github.com/chuanli11/MGANs) (torch Lua) 
 * Ulyanov et al "Texture Networks: Feed-forward Synthesis of Textures and Stylized Images":
     *  [testure_nets](https://github.com/DmitryUlyanov/texture_nets) (torch Lua) 
 * [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
