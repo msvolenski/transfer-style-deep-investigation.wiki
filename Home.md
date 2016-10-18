@@ -58,15 +58,16 @@
 * Pré-computa uma *strided convolutional network feed-forward* que captura as estatísticas das características dos *patches Markovianos* e é capaz de gerar saídas de dimensões arbitrárias diretamente;
 * Modelos Markovianos profundos capturam somente as estatísticas dos *patches* locais e as montam em imagens de alta resolução;
 * A ideia central é pré-computar a inversão da rede ajustando uma *strided convolutional network* para o processo de inversão, que opera de uma maneira puramente *feed-forward*;
-* Usa duas redes, uma como discriminadora e outra como generativa, para iterativamente melhorar o modelo através de um jogo *minimax*;
+* Usa duas redes, uma como discriminativa e outra como generativa, para iterativamente melhorar o modelo através de um jogo *minimax*;
 * Reprodução de textura mais fiel que os modelos de distribuição Gaussiana;
-* Rede discriminante contínua: aprende a distinguir patches de características atuais dos sintetizados inapropriadamente;
+* Rede discriminativa contínua: aprende a distinguir patches de características atuais dos sintetizados inapropriadamente;
 * Rede generativa: pega um *encoding* da camada Relu4_1 e decodifica diretamente em pixels da imagem sintetizada;
 * Ambas as redes são treinadas simultaneamente para maximizar a qualidade da rede generativa;
 * *MDANs (Markovian Deconvolutional Arversarial Networks)* produzem resultados que preservam melhor o conteúdo da foto de entrada e criam fundos mais naturais
 * *MGANs* produzem resultados mais estilizados, mas ainda assim comparáveis, com velocidade até 25.000 vezes maior;
 * Falha em transferir características faciais entre duas fotos de faces;
 * Método melhor para áreas que consistem de características reconhecíveis;
+* Usa VGG19, também é invariante a escala e obtém tempos muito similares aos de Ulyanov;
 
 ### [Ulyanov et al. - Texture Networks: Feed-forward Synthesis of Textures and Stylized Images](https://arxiv.org/pdf/1603.03417v1.pdf)
 * Comparado aos métodos acima, a rede produz imagens com qualidade similar;
