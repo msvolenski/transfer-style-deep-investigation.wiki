@@ -128,3 +128,10 @@ provide an explanation about why Gram matrix of feature maps \cite{Gatys_2016_CV
 ## Curiosidades
 
 * [Super resolution](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Schulter_Fast_and_Accurate_2015_CVPR_paper.pdf)
+
+## Importante
+* [VGG Face](http://www.robots.ox.ac.uk/~vgg/software/vgg_face/)
+* [VGG Face paper](http://www.robots.ox.ac.uk/~vgg/publications/2015/Parkhi15/parkhi15.pdf)
+* [FaceNet](https://github.com/davidsandberg/facenet)
+* [FaceNet paper](https://arxiv.org/pdf/1503.03832v3.pdf)
+* [Sugestão para melhorar performance em rostos (Li-fast)](https://arxiv.org/pdf/1511.06434v2.pdf)
