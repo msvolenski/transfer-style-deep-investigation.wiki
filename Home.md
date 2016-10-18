@@ -54,6 +54,8 @@
 * A mesclagem é melhor nas camadas intermediárias; 
 
 ### [Li and Wand - Precomputed Real-Time Texture Synthesis with Markovian Generative Adversarial Networks](https://arxiv.org/pdf/1604.04382v1.pdf)
+* Usa *Markovian Generative Adversarial Networks (MGANs)* - um método para treinar redes neurais generativas para síntese eficiente de textura.
+* Pré-computa uma *strided convolutional network feed-forward* que captura as estatísticas das características dos *patches Markovianos* e é capaz de gerar saídas de dimensões arbitrárias diretamente.
 
 ### [Ulyanov et al. - Texture Networks: Feed-forward Synthesis of Textures and Stylized Images](https://arxiv.org/pdf/1603.03417v1.pdf)
 * Comparado aos métodos acima, a rede produz imagens com qualidade similar;
