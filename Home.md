@@ -33,7 +33,8 @@
     * inversão de características de redes convolucionais para entender as informações da imagem retidas por diferentes camadas da rede;
 * Sobre o artigo acima (Gatys): método computacionalmente custoso pois requer uma passagem de ida e de volta pela rede pré-treinada;
 * Solução: treinar uma rede *feed-forward* para rapidamente aproximar as soluções para o problema de otimização;
-* Image Transform Net -> Deep Residual CNN. Utiliza as funções de erro propostas por Gatys na VGG16 (pré-treinada na ImageNet) para treinar os pesos da rede feed-forward a fim de efetuar uma transformação na imagem que leva a imagem de saída y^ a ser perceptualmente similar a uma imagem objetivo.
+* Image Transform Net -> [Deep Residual CNN](https://arxiv.org/pdf/1512.03385v1.pdf). 
+* Utiliza as funções de erro propostas por Gatys na VGG16 (pré-treinada na ImageNet) para treinar os pesos da rede feed-forward a fim de efetuar uma transformação na imagem que leva a imagem de saída y^ a ser perceptualmente similar a uma imagem objetivo.
 
 ### [Li and Wand - Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis] (https://arxiv.org/pdf/1601.04589v1.pdf)
 * Usa modelos de Markov Random Filter (MRF) e dCNNs (deep Convolutional Neural Networks);
