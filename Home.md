@@ -101,6 +101,10 @@ The Missing Ingredient for Fast Stylization](https://128.84.21.199/pdf/1607.0802
 * [informal introduction to style transfer](http://www.genekogan.com/works/style-transfer.html)
 * [feed forward neural doodle](http://dmitryulyanov.github.io/feed-forward-neural-doodle/)
 * [artistic style transfer](https://harishnarayanan.org/writing/artistic-style-transfer/)
+
+* [Zhiqiang Xia et al. "Every Filter Extracts A Specific Texture In Convolutional Neural Networks"](https://arxiv.org/abs/1608.04170)
+provide an explanation about why Gram matrix of feature maps \cite{Gatys_2016_CVPR} could represent image style.
+
 * **[VGG16 model for Keras](https://gist.github.com/baraldilorenzo/07d7802847aaad0a35d3)**
 * **[VGG16 in TensorFlow](https://www.cs.toronto.edu/~frossard/post/vgg16/)**
 * **[Caffe to TensorFlow model converter](https://github.com/ethereon/caffe-tensorflow)**
