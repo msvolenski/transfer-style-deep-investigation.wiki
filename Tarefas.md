@@ -1,17 +1,16 @@
-## Arthur
-* AWS
-* Artigo faces
-* Johnson
-* VGG16
+## Planning
 
-## Matheus
-* Artigo faces
-* Clonar repo stylist
-* Mahendran
-* VGG16
-
-## Sérgio
-* Johnson
-* Clonar repo stylist
-* Outras técnicas transfer style
-* VGG16
+* Confirm if VGG and VGG-Faces are the same neural network
+* Run Lua/Torch tutorial
+* Clone Johnson's repo: [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
+    * Run with a standard trained style [painting]
+    * Train with one face style [many times]
+    * Change weights from VGG to VGG-Faces
+    * Train with the same face style [many times]
+    * Validate/compare results [feeling]
+    * Modify loss function
+    * Change weights from VGG-Faces to VGG
+    * Train with one face style [many times]
+    * Change weights from VGG to VGG-Faces
+    * Train with the same face style [many times]
+    * Validate/compare results [feeling]
