@@ -2,6 +2,8 @@
 
 * Confirm if VGG and VGG-Faces are the same neural network
 * Run Lua/Torch tutorial
+* Download [CelebrityFaces](http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html) for training
+* Choose 2 "style" photos to start training
 * Clone Johnson's repo: [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
     * Run with a standard trained style [painting]
     * Train with one face style [many times]
