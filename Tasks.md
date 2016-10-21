@@ -8,8 +8,8 @@
     * Run with a standard trained style [painting]
      * fast_neural_style.lua
         * cpu OK ( ;
-        * gpu (GTX 460 1GB GDDR5) deu falta de memoria :( e não consegui rodar o cudnn (dá Error in CuDNN: CUDNN_STATUS_ARCH_MISMATCH)
-        * gpu 1080 OK  :)   inclusive o cudnn
+        * gpu (GTX 460 1GB GDDR5) memory is not enough :( cudnn not work (Error in CuDNN: CUDNN_STATUS_ARCH_MISMATCH)
+        * gpu 1080 OK  :)   cudnn  OK
     * Train with one face style [many times]
     * Change weights from VGG to VGG-Faces
     * Train with the same face style [many times]
