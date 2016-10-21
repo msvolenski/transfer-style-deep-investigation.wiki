@@ -6,6 +6,11 @@
 * Choose 2 "style" photos to start training
 * Clone Johnson's repo: [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
     * Run with a standard trained style [painting]
+      ** fast_neural_style.lua
+      *** cpu OK (
+      *** gpu (GTX 460 1GB GDDR5) deu falta de memoria :( 
+      *** não consegui rodar o cudnn (dá Error in CuDNN: CUDNN_STATUS_ARCH_MISMATCH)
+      *** vou testar na 1080
     * Train with one face style [many times]
     * Change weights from VGG to VGG-Faces
     * Train with the same face style [many times]
