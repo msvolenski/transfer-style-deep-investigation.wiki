@@ -7,7 +7,9 @@
 * Clone Johnson's repo: [fast-neural-style](https://github.com/jcjohnson/fast-neural-style)
     * Run with a standard trained style [painting]
      * fast_neural_style.lua
-        * cpu OK ( ;
+        * cpu
+            * Sérgio: OK ( ;
+            * Matheus: also ran on cpu, ~9s
         * gpu (GTX 460 1GB GDDR5) memory is not enough :( cudnn not work (Error in CuDNN: CUDNN_STATUS_ARCH_MISMATCH)
         * gpu 1080 OK  :)   cudnn  OK
     * Train with one face style [many times]
