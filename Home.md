@@ -100,6 +100,7 @@
 * Johnson et al. "Perceptual Losses for Real-Time Style Transfer and Super-Resolution ":
     * [fast-neural-style] (https://github.com/jcjohnson/fast-neural-style) (torch Lua) 
     * [testure_nets] (https://github.com/DmitryUlyanov/texture_nets) (torch Lua)
+    *[fast-neural-style Keras](https://github.com/titu1994/Fast-Neural-Style)(Keras Python)
 * Li and Wand "Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis" :
     *  [CNNMRF](https://github.com/chuanli11/CNNMRF) (torch Lua) 
 * Li and Wand "Precomputed Real-Time Texture Synthesis with Markovian Generative Adversarial Networks". :
