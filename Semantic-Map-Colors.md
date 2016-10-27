@@ -1,0 +1,10 @@
+hair - 0 86 185
+skin - 255 250 80
+eyebrows - 198 69 111
+eyes - 137 180 83
+nose - 88 27 108
+beard - 235 61 0
+ears - 71 104 33
+mouth - 0 158 194
+background - 255 255 255
+shirt - 0 0 0
