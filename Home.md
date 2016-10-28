@@ -107,7 +107,8 @@
     *  [MGANs](https://github.com/chuanli11/MGANs) (torch Lua) 
 * Ulyanov et al "Texture Networks: Feed-forward Synthesis of Textures and Stylized Images":
     *  [testure_nets](https://github.com/DmitryUlyanov/texture_nets) (torch Lua) 
-* [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
+* Alex J. Champandard "Semantic Style Transfer and Turning Two-Bit Doodles into Fine Artworks":
+    *  [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)
 * [neural-doodle](https://github.com/alexjc/neural-doodle)
 
 
