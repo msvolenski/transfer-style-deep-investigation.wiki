@@ -81,13 +81,14 @@
 ### [Ulyanov et al. - Instance Normalization: The Missing Ingredient for Fast Stylization](https://128.84.21.199/pdf/1607.08022v1.pdf)
 
 
+### [Alex J. Champandard - Semantic Style Transfer and Turning Two-Bit Doodles into Fine Artwork](https://arxiv.org/pdf/1603.01768v1.pdf)
 
 
 
 ### Others
 * https://arxiv.org/pdf/1508.06576v2.pdf
 * https://arxiv.org/pdf/1604.08610v1.pdf
-* https://arxiv.org/pdf/1603.01768v1.pdf
+
 
 
 ## Implementações
