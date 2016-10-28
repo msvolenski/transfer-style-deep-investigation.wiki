@@ -109,7 +109,7 @@
     *  [testure_nets](https://github.com/DmitryUlyanov/texture_nets) (torch Lua) 
 * Alex J. Champandard "Semantic Style Transfer and Turning Two-Bit Doodles into Fine Artworks":
     *  [neural-doodle](https://github.com/alexjc/neural-doodle) (implementação em Python)
-[fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle) 
+* [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle) 
 
 
 ## Outras fontes
