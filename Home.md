@@ -108,8 +108,8 @@
 * Ulyanov et al "Texture Networks: Feed-forward Synthesis of Textures and Stylized Images":
     *  [testure_nets](https://github.com/DmitryUlyanov/texture_nets) (torch Lua) 
 * Alex J. Champandard "Semantic Style Transfer and Turning Two-Bit Doodles into Fine Artworks":
-    *  [fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle)(implementação em Python) 
-* [neural-doodle](https://github.com/alexjc/neural-doodle)
+    *  [neural-doodle](https://github.com/alexjc/neural-doodle) (implementação em Python)
+[fast-neural-doodle](https://github.com/DmitryUlyanov/fast-neural-doodle) 
 
 
 ## Outras fontes
