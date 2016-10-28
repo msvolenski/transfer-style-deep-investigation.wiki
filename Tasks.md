@@ -16,7 +16,8 @@
         * gpu 1080 OK  :)   cudnn  OK
     * Train with one face style [many times]
 
-    * read https://arxiv.org/pdf/1603.01768v1.pdf
+    * read [Alex J. Champandard - Semantic Style Transfer and Turning Two-Bit Doodles into Fine Artwork]
+(https://arxiv.org/pdf/1603.01768v1.pdf)
 
     * Change weights from VGG to VGG-Faces
     * Train with the same face style [many times]
