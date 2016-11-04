@@ -85,7 +85,7 @@
 
 * Concatena um canal semantico com os filtros regulares das camadas de uma dCNN;
 * O canal é computado por um down-sampling de um mapa semantico posto na entrada;
-* O mapa utilizado é ora manualmente confeccionado, ora é utilizada segmentação semantica já existente na literatura;
+* O mapa utilizado é ora manualmente confeccionado, ora é utilizada segmentação semantica já existente na literatura [Martin Thoma - A Survey of Semantic Segmentation](https://arxiv.org/pdf/1602.06541.pdf);
 * A rede dCNN utilizada é a rede de [Li and Wand - Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis] (https://arxiv.org/pdf/1601.04589v1.pdf) vista acima, onde o modelo generativo MRF é usado em camadas superiores da rede (relu3_1 e relu4_1 da rede VGG com 19 camadas);
 * Em tais camadas são calculadas funções de custo baseadas na distancia euclidiana entre os "patches" das imagens geradas e as correlações cruzadas normalizadas destes com os "patches" de estilo;
 * O processo de otimização utiliza o algoritmo L-BFGS;
