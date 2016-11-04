@@ -90,8 +90,8 @@
 * Em tais camadas são calculadas funções de custo baseadas na distancia euclidiana entre os "patches" das imagens geradas e as correlações cruzadas normalizadas destes com os "patches" de estilo;
 * O processo de otimização utiliza o algoritmo L-BFGS;
 * Problemas:
-    * Os valores dos mapas semanticos podem não esta com magnitude similar;
-    * Um numero de patches pequeno causa padrões repetitivos;
+    * Os valores dos mapas semanticos podem não estar com magnitude similar;
+    * Um número de patches pequeno causa padrões repetitivos;
     * A adição do número de patches pode reduzir rapidamente a performance.
 
 
