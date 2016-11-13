@@ -125,6 +125,7 @@
 
 ## Outras fontes
 
+* [VGG_face normalizacao](http://www.wisdom.weizmann.ac.il/~/vision/courses/2016_2/FCN/matconvnet-fcn-master/matconvnet/doc/site/docs/pretrained.md)
 * [artistic style blog](http://jamesrobertlloyd.com/blog-2015-09-01-neural-art.html)
 * [informal introduction to style transfer](http://www.genekogan.com/works/style-transfer.html)
 * [feed forward neural doodle](http://dmitryulyanov.github.io/feed-forward-neural-doodle/)
